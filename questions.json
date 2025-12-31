@@ -1,0 +1,94 @@
+{
+  "heading": "G9AU_Current Electricity-III",
+  "topics": [
+    {
+      "heading": "Current Electricity-III",
+      "questions": [
+        {
+          "questionNo": 3,
+          "question": "A wire has length L and area A. If its length is doubled and its area is halved, the resistance becomes:",
+          "options": [
+            {"text": "2R"},
+            {"text": "4R"},
+            {"text": "R/2"},
+            {"text": "R/4"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": " If a wire’s length is reduced to one third and its diameter is doubled, how does the resistance change?",
+          "options": [
+            {"text": "R/3"},
+            {"text": "R/12"},
+            {"text": "R/16"},
+            {"text": "R/48"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 4,
+          "question": "The resistance of a metal wire of length 1m is 26Ω at 20°C. If the diameter of the wire is 0.3mm, what will be the resistivity of the metal at that temperature? ",
+          "input": [
+            { "operand": "" },
+            { "operand": "." },
+            { "operand": "" },
+            { "operand": "x" },
+            { "operand": "" },
+            { "operand": "" },
+            { "operand": "Ωm" }
+            
+          ],
+          "answer": ["1",".","84","X","10","<sup>-6</sup>","Ωm"]
+        },
+        {
+          "questionNo": 5,
+          "question": "A wire of given material having length l and area of cross section A has a resistance of 4Ω. What would be the resistance of another wire of the same material having length l/2 and area of cross section 2A?",
+          "input": [
+            { "operand": "The resistance of the new wire is:" },
+            { "operand": "" },
+            { "operand": "Ω" }
+            
+          ],
+          "answer": ["The resistance of the new wire is:","1","Ω"]
+        },
+        {
+          "questionNo": 6,
+          "question": "A copper wire has a diameter of 0.5 mm. What length of this wire is required to obtain a resistance of 10 Ω? How will the resistance change if the diameter of the wire is doubled?<br><i><b>Hint:</b> Resistivity of copper = 1.6 x 10<sup>-8</sup> Ωm</i>",
+          "input": [
+            { "operand": "The length of the wire is:" },
+            { "operand": "" },
+            { "operand": "." },
+            { "operand": "" },
+            { "operand": "m" },
+            { "operand": "<br>The new resistance is:" },
+            { "operand": "" },
+            { "operand": "." },
+            { "operand": "" },
+            { "operand": "Ω" }
+            
+          ],
+          "answer": ["The length of the wire is:","122",".","7","m","<br>The new resistance is:","2",".","5","Ω"]
+        },
+        {
+          "questionNo": 7,
+          "question": "Let the resistance of an electrical component remain constant while the voltage across the two ends of the component decreases to half of its former value. What change will occur in the current through it?",
+          "input": [
+            { "operand": "The resistance of the new wire is:" },
+            { "operand": "" },
+            { "operand": "Ω" }
+            
+          ],
+          "answer": ["The resistance of the new wire is:","1","Ω"]
+        },
+        {
+          "questionNo": 3,
+          "question": "List three things that resistance depends on.",
+           "text_area": "",
+          "answer": ["Resistance of a conductor mainly depends on three main factors:<br>1. The resistance of a wire depends on its length. The longer the wire is, the greater the resistance becomes.<br><b>R∝l</b><br>2. It also depends on the thickness (cross sectional area) of the wire. The thicker the wire is, the lower the resistance will be.<br><b>R∝1/A</b><br>3. The resistance of a conductor also depends on the material it is made of. Different materials have different resistivities, which determine how easily electrons can flow through them.<br><b>R∝ρ (rho)</b><br><b>Resistance (R) = Resistivity (ρ) x length (l)/ Area (A)</b>"]
+        }
+        
+      ]
+    }
+  ]
+}
